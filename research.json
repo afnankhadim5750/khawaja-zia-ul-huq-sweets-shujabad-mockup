@@ -1,0 +1,46 @@
+{
+ "name": "Khawaja Zia Ul Huq Sweets & Bakers",
+ "city": "Shujabad",
+ "trade": "Bakery / sweets & bakers",
+ "address": "Allah ho Chowk, Jalalpur Rd, Shujaabad 59220, Pakistan",
+ "coordinates": {
+  "lat": 29.873264,
+  "lng": 71.294121
+ },
+ "phone": "+92 301 772 3698",
+ "phone_consistency": "Consistent across 2 sources: trek.pk Shujabad restaurants listing and Facebook-derived profile (+923017723698).",
+ "rating": 4.0,
+ "reviews": 411,
+ "rating_sources": [
+  "trek.pk Shujabad restaurants: 4.0 (411 reviews), crawled fresh 15 Dec 2026",
+  "trek.pk Shujabad guide, last checked 17 Nov 2026: Bakery 4.0 (411)"
+ ],
+ "hours": "Not published in sources found - site says call ahead, no hours invented",
+ "official_website": null,
+ "official_website_check": "No official domain found 15 Dec 2026. trek.pk Website link points to facebook.com; Facebook profile Website field is the Facebook page itself. CAUTION: khawajasweets.com is a different business (Khawaja Sweets & Bakers, Jhang) - not mixed.",
+ "socials": {
+  "facebook": "https://www.facebook.com/profile.php?id=61571544663332"
+ },
+ "signature_sourced": [
+  "Sweets & bakery items (name/category only - no specific items verified; site uses generic sweets/bakery categories carefully framed, Prices on request once)"
+ ],
+ "review_themes": [
+  "Thin/no independent review text found - no invented themes or quotes; site uses 'Why locals choose' treatment"
+ ],
+ "sources": [
+  "https://trek.pk/listings/shujabad/restaurants",
+  "https://trek.pk/places/shujabad",
+  "https://www.facebook.com/profile.php?id=61571544663332",
+  "https://poidata.io/report/bakery/pakistan/shujaab%C4%81d"
+ ],
+ "unverified": [
+  "Opening hours",
+  "Menu items and prices",
+  "Founding year",
+  "Staff",
+  "Delivery/wholesale services"
+ ],
+ "day": 42,
+ "date": "2026-12-15",
+ "slug": "khawaja-zia-ul-huq-sweets-shujabad-mockup"
+}
