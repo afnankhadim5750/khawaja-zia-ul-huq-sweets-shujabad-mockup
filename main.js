@@ -1,4 +1,6 @@
 (function(){
+  if('scrollRestoration' in history) history.scrollRestoration='manual';
+  if(!location.hash) window.scrollTo(0,0);
   var btn=document.querySelector('[data-menu-toggle]');
   var menu=document.querySelector('[data-mobile-menu]');
   if(btn&&menu){
